@@ -9,6 +9,8 @@ Artifact: [Our Doxygen Files](https://github.com/xavierliancw/Based-Itinerary/tr
 
 Artifact: [State Diagram 1](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/State%20Diagrams/state%20diagram%20%231.pdf)
 
-Artifact: [State Diagram 2](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/State%20Diagrams/state%20diagram%232%20.pdf)
+Artifact: [State Diagram 2](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/State%20Diagrams/state%20diagram%20%232.pdf)
 
-Artifact: [State Diagram 3]()
+Artifact: [State Diagram 3](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/State%20Diagrams/state%20diagram%20%233.pdf)
+
+Artifact: [Use Cases]()
