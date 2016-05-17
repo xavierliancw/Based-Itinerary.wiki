@@ -12,7 +12,7 @@ Here is some example code anyway:
         `}`  
         `//If neither national nor american, throw error`  
         `else`  
-        `{`
+        `{`  
         `    QMessageBox::warning(this, tr("Editing Error"),`  
         `                         tr("League can only be \"National\" "`  
         `                            "or \"American\"."),`  
