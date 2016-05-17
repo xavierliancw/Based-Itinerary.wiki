@@ -14,5 +14,4 @@ Artifact: [State Diagram 2](https://github.com/xavierliancw/Based-Itinerary/blob
 Artifact: [State Diagram 3](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/State%20Diagrams/state%20diagram%20%233.pdf)
 
 To view our use cases, pleas download the Word document.  
-
-Artifact: [Use Cases](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/Use%20Case%20Diagrams/UseCaseDiagrams.docx)
+Artifact: [Use Cases Word Document](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/Use%20Case%20Diagrams/UseCaseDiagrams.docx)
