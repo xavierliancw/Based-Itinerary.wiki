@@ -1,1 +1,1 @@
-basraeadscsdfaea
+Artifact: [Our Test Plan](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/Test%20Plan.pdf)
