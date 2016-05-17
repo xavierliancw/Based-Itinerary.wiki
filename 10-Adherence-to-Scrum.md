@@ -1,4 +1,4 @@
-Artifact: [Our Scrum Logs](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/Scrum%20Log.txt)  
+Artifact: [Link to Our Raw Scrum Logs](https://github.com/xavierliancw/Based-Itinerary/blob/master/Artifacts/Scrum%20Log.txt)  
 
 Scrum Log
 ---------
